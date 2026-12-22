@@ -1,3 +1,7 @@
+> [!IMPORTANT]
+> **Projeto arquivado.** Esta é a versão antiga (v4), mantida só como histórico.
+> A versão atual está em **[TeleEmpuxo-APP](https://github.com/Bernardo-vignatti/TeleEmpuxo-APP)**.
+
 # 🚀 TeleEmpuxo — Sistema de Telemetria de Empuxo
 
 **Versão:** ESP32 v2.5 · Servidor v4.0  
